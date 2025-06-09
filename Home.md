@@ -1,10 +1,10 @@
-# Redirecting to Intel HEXL
+# 📚 Documentation
 
-If you are not redirected automatically, [click here](https://intellabs.github.io/hexl/).
+Looking for the full documentation?
 
-<!-- Redirect using meta refresh -->
-<html>
-  <head>
-    <meta http-equiv="refresh" content="0; url=https://intellabs.github.io/hexl/" />
-  </head>
-</html>
+👉 Visit the official HEXL docs here:  
+🔗 [https://intellabs.github.io/hexl/](https://intellabs.github.io/hexl/)
+
+---
+
+This GitHub Wiki is not in use. All documentation is maintained on the official site linked above.
